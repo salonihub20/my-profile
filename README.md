@@ -1,2 +1,3 @@
-# my-profile
-# Hi, I'm Saloni 👋  B.Tech CSE student | Aspiring Software Engineer  ## Skills --C, C++ - Python - HTML,  Java  &amp; GitHub basics  
+ B.Tech CSE Student | Aspiring Full Stack Developer 🚀
+C • C++ • Java • Python • HTML 
+Building projects & learning new technologies ✨
